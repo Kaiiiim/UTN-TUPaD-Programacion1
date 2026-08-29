@@ -501,3 +501,4 @@ if vida_gladiador > 0:
 elif vida_gladiador <= 0:
     print("DERROTA.\n")
     print("Has caído en combate.")
+    
